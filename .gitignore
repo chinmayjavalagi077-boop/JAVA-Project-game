@@ -1,0 +1,7 @@
+/build/classes/
+/build/test-classes/
+/build/main-sources.txt
+/build/test-sources.txt
+/target/
+*.db
+*.properties
